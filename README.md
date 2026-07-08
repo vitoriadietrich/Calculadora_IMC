@@ -1,8 +1,8 @@
-# ⚖️ Calculadora de IMC
+# Calculadora de IMC
 
 Projeto desenvolvido com HTML, CSS e JavaScript para calcular o Índice de Massa Corporal (IMC) a partir do peso e altura informados pelo usuário.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 * Cálculo automático do IMC
 * Classificação do resultado conforme a tabela de IMC
@@ -10,13 +10,13 @@ Projeto desenvolvido com HTML, CSS e JavaScript para calcular o Índice de Massa
 * Interface simples e responsiva
 * Validação dos campos de entrada
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * HTML5
 * CSS3
 * JavaScript
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 /
@@ -26,7 +26,7 @@ Projeto desenvolvido com HTML, CSS e JavaScript para calcular o Índice de Massa
 └── README.md
 ```
 
-## ▶️ Como Executar
+## Como Executar
 
 1. Clone o repositório:
 
@@ -42,7 +42,7 @@ cd calculadora-imc
 
 3. Abra o arquivo `index.html` em seu navegador.
 
-## 📚 Aprendizados
+## Aprendizados
 
 Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
@@ -52,11 +52,11 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 * Operações matemáticas com JavaScript
 * Atualização dinâmica da interface
 
-## 🎯 Objetivo
+## Objetivo
 
 O objetivo deste projeto é aplicar conceitos fundamentais de JavaScript por meio da criação de uma calculadora capaz de determinar o IMC e apresentar sua respectiva classificação.
 
-## 📊 Classificação do IMC
+## Classificação do IMC
 
 | IMC            | Classificação      |
 | -------------- | ------------------ |
@@ -67,6 +67,6 @@ O objetivo deste projeto é aplicar conceitos fundamentais de JavaScript por mei
 | 35,0 a 39,9    | Obesidade Grau II  |
 | Acima de 40,0  | Obesidade Grau III |
 
-## 👨‍💻 Autor
+## Autor
 
 Desenvolvido por **Vitória Dietrich**.
